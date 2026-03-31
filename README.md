@@ -14,6 +14,7 @@ This project demonstrates monitoring of a Node.js application using Prometheus a
 ```bash
 docker-compose up --build
 
+```
 
 # 🌐 Services
 
